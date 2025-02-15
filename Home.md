@@ -7,7 +7,7 @@
 **Integrantes:**
 * Gabriel 
 * Laryssa de Oliveira Ferreira - 222005386
-* Weldo 
+* Weldo Ginçalves da Silva Junior - 222014133
 * Victor
 * Luis
 
