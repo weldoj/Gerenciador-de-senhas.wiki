@@ -9,6 +9,7 @@
 * Laryssa de Oliveira Ferreira - 222005386
 * Weldo 
 * Victor
+* Luis
 
 **Semestre:** 2024/2
 
